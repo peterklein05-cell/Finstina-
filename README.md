@@ -1,0 +1,2 @@
+# Finstina-
+Finstina app
